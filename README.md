@@ -1,6 +1,6 @@
 # Telegram UPI Shop Bot (India — Free Auto-Verify)
 
-Ready-to-deploy Python Telegram Shop Bot with **automatic UPI payment verification** using **[SR King FamPay Gateway](https://fampaygateway.lovable.app)**.
+Ready-to-deploy Python Telegram Shop Bot with **automatic UPI payment verification** using **[SR King FamPay Gateway](https://pay.srkings.in)**.
 
 ### Features
 - **₹0 platform fees** — payments go straight to your FamPay UPI ID
@@ -8,7 +8,7 @@ Ready-to-deploy Python Telegram Shop Bot with **automatic UPI payment verificati
 - **Background auto-verification** — delivers even if the buyer closes the payment page
 
 ### Setup (2 Minutes)
-1. Get your free gateway code at [https://fampaygateway.lovable.app/dashboard](https://fampaygateway.lovable.app/dashboard).
+1. Get your free gateway code at [https://pay.srkings.in/dashboard](https://pay.srkings.in/dashboard).
 2. Copy `.env.example` to `.env` and fill in `TELEGRAM_BOT_TOKEN`, `FAMPAY_GATEWAY_CODE`, and `BOT_USERNAME`.
 3. Install & run:
 ```bash
